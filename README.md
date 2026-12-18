@@ -13,7 +13,7 @@ Estudante de Engenharia de Computação, com interesse em sistemas embarcados, p
 - [IPI-trabalho-final](https://github.com/Zameister/IPI-trabalho-final): remoção de neblina em imagens com o método Dark Channel Prior (MATLAB)
 - [AlimentadorAutomatico](https://github.com/Zameister/AlimentadorAutomatico): alimentador automático de pets com MSP430 (C)
 - [sistema-compras-feiras](https://github.com/Zameister/sistema-compras-feiras): sistema de compras em feiras, com testes automatizados (C++)
-- [futuro-programado](https://github.com/Zameister/futuro-programado): site de um projeto de extensão de ensino de tecnologia (HTML, CSS, JS)
+- [futuro-programado](https://github.com/Zameister/futuro-programado): site do projeto de extensão Futuro Programado, da UnB (HTML, CSS, JS)
 
 ---
 
@@ -32,4 +32,4 @@ Computer Engineering student interested in embedded systems and image and video 
 - [IPI-trabalho-final](https://github.com/Zameister/IPI-trabalho-final): single image haze removal with the Dark Channel Prior method (MATLAB)
 - [AlimentadorAutomatico](https://github.com/Zameister/AlimentadorAutomatico): automatic pet feeder built on an MSP430 (C)
 - [sistema-compras-feiras](https://github.com/Zameister/sistema-compras-feiras): market shopping system with automated tests (C++)
-- [futuro-programado](https://github.com/Zameister/futuro-programado): website for a technology education outreach project (HTML, CSS, JS)
+- [futuro-programado](https://github.com/Zameister/futuro-programado): website for Futuro Programado, a UnB outreach project (HTML, CSS, JS)
